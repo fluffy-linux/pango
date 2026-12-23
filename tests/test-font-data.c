@@ -94,8 +94,10 @@ static PangoFontMetrics boxes_unhinted_metrics = {
   .ascent = 204800,
   .descent = 102400,
   .height = 307200,
-  .approximate_char_width = 49273,
-  .approximate_digit_width = 58368,
+  /* Boxes has no letters or digits: these are the fallback font's, which
+   * fonts.conf makes Cantarell (upstream's are of its CI's fonts) */
+  .approximate_char_width = 46201,
+  .approximate_digit_width = 62464,
   /* Font doesn't have these set, so we get pango defaults */
   .underline_position = -1024,
   .underline_thickness = 1024,
